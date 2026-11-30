@@ -22,8 +22,6 @@ Feel free to reach out to me on my socials:
 </ul>
 {% endif %}
 
-You're also welcome to join the [Discord community]({{ site.discord_invite }}){:target="_blank" rel="noopener noreferrer"} and chat with me and other developers.
-
 If email is your preferred method of communication, you can reach me at:
 
 {% if site.emails %}
